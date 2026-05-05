@@ -1,0 +1,5 @@
+# Python stdlib only – no pip dependencies
+# External tools required:
+#   nmap        → sudo apt install nmap
+#   gobuster    → sudo apt install gobuster
+#   ffuf        → sudo apt install ffuf
